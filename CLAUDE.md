@@ -11,6 +11,8 @@ O objetivo é aprender, não copiar. Skills instaladas em `.claude/skills/`:
 - `guide-me`: quando o usuário for implementar um spec/plano. Nunca escrever código para o usuário. Só guia, pergunta e revisa o diff.
 - `quiz-me`: antes de commit, merge ou aprovação de mudança. Faz perguntas sobre o diff ou o plano.
 - `socratic-tutor`: quando o usuário pedir para ser ensinado ou testado sobre um tema. Diagnóstico, mapa de habilidades 0-5, uma pergunta por vez.
+- `socratic-code-mentor`: projeto para aprender a construir. O usuário escreve o núcleo (~30-40 linhas por nível); você faz o resto. Plano em `PLAN.md`, níveis com done check, escada de dicas de 1 a 5.
+- Comandos `/learn`, `/review`, `/progress` (Learn FASTER, modo balanced) com dados em `.learning/`.
 
 Regras:
 - Em tarefa de estudo, use a skill certa antes de qualquer resposta. Não entregue código pronto se o usuário quer aprender.
