@@ -1,11 +1,11 @@
 # Progresso
 Objetivo: aprender mensageria (RabbitMQ) e arquitetura orientada a eventos com .NET
-Nível: iniciante em mensageria; básico em C#/.NET | Horas/semana: 1
+Nível: iniciante em mensageria, nunca abriu RabbitMQ antes; básico em C#/.NET | Horas/semana: 1
 Atualizado: 2026-11-28
 
 ## Trilha
-- [ ] Fase 0: Fundação (SDK .NET, Docker, RabbitMQ no ar) | em andamento | projeto: Pedidos | 2026-11-28
-- [ ] Fase 1: Mensageria básica (producer, consumer, ack manual, prefetch) | pendente | projeto: Pedidos
+- [x] Fase 0: Fundação (Docker, RabbitMQ no ar, painel aberto) | feito | projeto: Pedidos | 2026-11-28
+- [ ] Fase 1: Mensageria básica (producer, consumer, ack manual, prefetch) | em andamento | projeto: Pedidos
 - [ ] Fase 2: Roteamento (direct, fanout, topic) | pendente | projeto: Pedidos
 - [ ] Fase 3: Saga coreografada (estoque, pagamento, compensação) | pendente | projeto: Pedidos
 - [ ] Fase 4: Resiliência (retry, DLQ, idempotência, Outbox) | pendente | projeto: Pedidos
