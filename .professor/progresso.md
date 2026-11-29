@@ -16,7 +16,9 @@ Atualizado: 2026-11-29
 - Pedidos | em planejamento | repo: jfdsantos/pedidos (branch claude/gifted-faraday-lgc3le) | deploy: - | handoff: ver handoff.md
 
 ## Próximo passo
-Fase 1, nível 0 do PLAN.md: confirmar `docker ps` (rabbit) e `dotnet list package` (RabbitMQ.Client). Depois nível 1: producer publica em `pedidos`.
+Nível 0 validado (2026-11-29): build ok, RabbitMQ.Client 7.2.2, container `rabbit` up.
+CS8802 corrigido (2026-11-29): único top-level entrypoint em `Program.cs`; publisher em `Send.SendAsync()`; consumer em `Receive.ReceiveAsync()`.
+Nível 1 validado (2026-11-29): `list_queues` mostra `pedidos 1`. Ajustes feitos e validados (build ok): conexão não usada removida de `Program.cs`; `Persistent = true` em `send.cs`. Próximo: nível 2, consumer com ack manual.
 
 ## Ponteiros
 - Lições e dúvidas: .professor/licoes.md
